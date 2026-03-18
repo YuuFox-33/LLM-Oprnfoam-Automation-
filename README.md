@@ -1,1 +1,1 @@
-# LLM-Oprnfoam-Automation-
+# LLM-Openfoam-Automation-
